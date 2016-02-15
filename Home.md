@@ -2,7 +2,9 @@ Welcome to the WebglMeridianTesting wiki!
 
 At the moment this is just a test project to load a Roo File from Meridian 59 and render it in Webgl Using Three.js.
 
-It uses a basic Three.js "Fly Around" movement library currently, (Simply move the mouse around the screen and the view will rotate in that direction), Left click to move forwards, right click to move back (If you cant find the room, look directly down and right click to zoom out till you see it)
+It uses a basic Three.js "Fly Around" movement library currently, (Simply move the mouse around the screen and the view will rotate in that direction), Left click to move forwards, right click to move back (If you cant find the room, look directly down and right click to zoom out till you see it).
+
+To Run this test, You will need a local web server, the code will error trying to load resources from the local file system. (I have used IIS myself, although you have to add the .roo extension with a MIME type of application/octet-stream Although this is in the web.config file) 
 
 Currently there are several key issues with the code, and these are described below.
 
