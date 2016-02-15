@@ -14,3 +14,4 @@ Currently there are several key issues with the code, and these are described be
 
 * Transparent textures dont always render in the correct order, this seems to be an issue with Webgl / Three.js. The solution may be to calculate the correct order in the rendering loop and re-set the Depth settings correctly for the transparent textures according to some Stack Overflow posts, although i have not explored this as such.
 
+* There are instances where the Upper / Lower walls may not be correct (The Island blacksmith for example).
